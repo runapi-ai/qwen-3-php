@@ -39,7 +39,6 @@ final class Qwen3ClientTest extends TestCase
             'aspect_ratio' => '1:1',
             'output_format' => 'png',
             'enable_prompt_expansion' => true,
-            'enable_safety_checker' => true,
             'negative_prompt' => 'sample',
             'callback_url' => '']);
 
@@ -66,7 +65,6 @@ final class Qwen3ClientTest extends TestCase
             'aspect_ratio' => '1:1',
             'output_format' => 'png',
             'enable_prompt_expansion' => true,
-            'enable_safety_checker' => true,
             'negative_prompt' => 'sample',
             'seed' => 1]);
 
@@ -93,7 +91,6 @@ final class Qwen3ClientTest extends TestCase
             'aspect_ratio' => '1:1',
             'output_format' => 'png',
             'enable_prompt_expansion' => true,
-            'enable_safety_checker' => true,
             'negative_prompt' => 'sample',
             'seed' => 1]);
     }
@@ -115,7 +112,6 @@ final class Qwen3ClientTest extends TestCase
             'aspect_ratio' => '1:1',
             'output_format' => 'png',
             'enable_prompt_expansion' => true,
-            'enable_safety_checker' => true,
             'negative_prompt' => 'sample',
             'seed' => 1]);
 
